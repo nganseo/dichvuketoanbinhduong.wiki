@@ -1,4 +1,4 @@
-Công tắc là [http://dienmaygiadung.net.vn/danh-muc-san-pham/thiet-bi-dien-323.html](thiet bi dien) tất yếu trong cuộc sống của con người
+Công tắc là [thiet bi dien](http://dienmaygiadung.net.vn/danh-muc-san-pham/thiet-bi-dien-323.html) tất yếu trong cuộc sống của con người
 Đây là phiên bản sản phẩm mới nhất, RI01 là công tắc điều khiển từ xa  có thể học lệnh từ các remote hồng ngoại trong gia đình như của TV, đầu đĩa, quạt…cũng như các remote sóng RF 315Mhz thông dụng (remote của cửa cuốn, khóa ô tô) để điều khiển thiết bị gắn vào công tắc.
 
 Công tắc điều khiển từ xa phiên bản mới có các tính năng cao cấp sau:
@@ -25,4 +25,4 @@ Nên có thể lắp theo ý thích : 1 hạt , 2 hạt , 3 hạt , 1 hạt 1 �
 -Điện áp sử dụng : 220 von
 -Công suất chịu tải : 500 W
 
-Trung tâm Kim biên chuyên cung cấp: [http://dienmaygiadung.net.vn/danh-muc-san-pham/cap-dieu-khien.html](dây điện), [http://dienmaygiadung.net.vn/](dien may gia dung),.........vv
+Trung tâm Kim biên chuyên cung cấp: [dây điện](http://dienmaygiadung.net.vn/danh-muc-san-pham/cap-dieu-khien.html), [dien may gia dung](http://dienmaygiadung.net.vn/),.........vv
